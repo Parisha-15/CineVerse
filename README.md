@@ -5,7 +5,12 @@ Admin users can also manage movie and show information through the console inter
 
 This project demonstrates basic concepts of:
 
-Java programming,Database connectivity using MySQL,User authentication and role-based access,Ticket booking and seat management and Data structures such as stacks, queues, linked lists, and trees are taken into to make system efficient.
+Java programming,
+Database connectivity using MySQL,
+User authentication and role-based access,
+Ticket booking and seat management,
+Data structures such as stacks, queues, linked lists, and trees are taken into to make system efficient.
+
 
 
 
